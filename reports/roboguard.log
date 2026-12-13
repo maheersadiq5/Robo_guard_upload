@@ -1,0 +1,4 @@
+2026-12-13 16:30:50,116 INFO core.loader: Loaded 7409 rows and 24 columns
+2026-12-13 16:30:50,176 INFO core.cleaning: Dropped 46 empty rows
+2026-12-13 16:30:50,225 INFO core.cleaning: Dropped 1 duplicate rows
+2026-12-13 16:30:50,386 INFO core.analysis: Outliers counted for 19 columns
